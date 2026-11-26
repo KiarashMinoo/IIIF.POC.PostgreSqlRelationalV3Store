@@ -125,6 +125,10 @@ It is most appropriate when the application needs relational queries and constra
 
 For a repository that mainly stores and serves opaque Manifests, complete-document JSONB storage may remain simpler.
 
+## Author
+
+Built by [Ahmad Kiarash Minoo](https://kiarashminoo.com/). Read the [IIIF.Manifest.Serializer.Net overview](https://kiarashminoo.com/projects/iiif-manifest-serializer-net/).
+
 ## License
 
 Free to use — this is a proof-of-concept repository with no usage restrictions.
