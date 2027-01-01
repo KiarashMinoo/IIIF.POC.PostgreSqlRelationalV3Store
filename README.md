@@ -131,4 +131,4 @@ Built by [Ahmad Kiarash Minoo](https://kiarashminoo.com/). Read the [IIIF.Manife
 
 ## License
 
-Free to use — this is a proof-of-concept repository with no usage restrictions.
+This repository is open source under the [MIT License](LICENSE).
